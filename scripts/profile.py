@@ -577,6 +577,10 @@ def main():
             CACHE.write_text(json.dumps(s))
     OUT.mkdir(exist_ok=True)
     hero(s), stats(s), calendar(s), links(), readme(s)
+    # The same totals as a small public file, so the portfolio site can show them without its own token.
+    public = {k: s[k] for k in ("updated", "joined", "all_time", "last_year", "owned", "public",
+                                "active_days", "longest_streak", "best_day")}
+    (OUT / "stats.json").write_text(json.dumps(public, indent=1) + "\n")
     print(f"Rendered profile: {fmt(s['last_year'])} contributions in the last year, {s['owned']} repositories.")
 
 

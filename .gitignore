@@ -6,6 +6,7 @@
 !README.md
 !profile/
 !profile/*.svg
+!profile/stats.json
 !scripts/
 !scripts/profile.py
 !.github/
