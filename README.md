@@ -2,8 +2,8 @@
 
 <a href="https://aamir.qzz.io"><picture><source media="(max-width: 700px)" srcset="profile/hero-mobile.svg?v=9baeeda2ec"><img src="profile/hero.svg?v=0ed53c56f9" width="100%" alt="Aamir Abdul Kader, AI and software engineer in Doha, Qatar. I build products end to end: architecture, cloud, AI and product."></picture></a>
 
-<picture><source media="(max-width: 700px)" srcset="profile/stats-mobile.svg?v=c4734c0941"><img src="profile/stats.svg?v=529373eaca" width="100%" alt="On GitHub: 3,964 contributions since October 2023, 2,953 in the last 12 months, 46 repositories of my own, 6 of them public."></picture>
+<picture><source media="(max-width: 700px)" srcset="profile/stats-mobile.svg?v=6522f4ad17"><img src="profile/stats.svg?v=f07f2296ef" width="100%" alt="On GitHub: 3,977 contributions since October 2023, 2,966 in the last 12 months, 47 repositories of my own, 6 of them public."></picture>
 
-<picture><source media="(max-width: 700px)" srcset="profile/calendar-mobile.svg?v=73528f8df4"><img src="profile/calendar.svg?v=d4219884ed" width="100%" alt="2,953 contributions in the last 12 months"></picture>
+<picture><source media="(max-width: 700px)" srcset="profile/calendar-mobile.svg?v=54bdb0ccdc"><img src="profile/calendar.svg?v=42b10e74b1" width="100%" alt="2,966 contributions in the last 12 months"></picture>
 
 <p><a href="https://aamir.qzz.io"><picture><source media="(max-width: 700px)" srcset="profile/link-site-mobile.svg?v=5fe5ba8aa7"><img src="profile/link-site.svg?v=3ed31075ec" width="100%" alt="Website: aamir.qzz.io"></picture></a><br><a href="https://www.linkedin.com/in/aamir-abdul-kader/"><picture><source media="(max-width: 700px)" srcset="profile/link-linkedin-mobile.svg?v=bd1544c194"><img src="profile/link-linkedin.svg?v=1ceef9611e" width="100%" alt="Linkedin: Aamir Abdul Kader"></picture></a><br><a href="mailto:aamir.abdulkader6@gmail.com"><picture><source media="(max-width: 700px)" srcset="profile/link-email-mobile.svg?v=14d9e71882"><img src="profile/link-email.svg?v=c4fba520b1" width="100%" alt="Email: aamir.abdulkader6@gmail.com"></picture></a></p>
