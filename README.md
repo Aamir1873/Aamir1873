@@ -2,7 +2,7 @@
 
 <a href="https://aamir.qzz.io"><picture><source media="(max-width: 700px)" srcset="profile/hero-mobile.svg?v=9baeeda2ec"><img src="profile/hero.svg?v=0ed53c56f9" width="100%" alt="Aamir Abdul Kader, AI and software engineer in Doha, Qatar. I build products end to end: architecture, cloud, AI and product."></picture></a>
 
-<picture><source media="(max-width: 700px)" srcset="profile/stats-mobile.svg?v=72e40b0f65"><img src="profile/stats.svg?v=0d7a0b33df" width="100%" alt="On GitHub: 4,019 contributions since October 2023, 3,008 in the last 12 months, 48 repositories of my own, 6 of them public."></picture>
+<picture><source media="(max-width: 700px)" srcset="profile/stats-mobile.svg?v=43bab4ed26"><img src="profile/stats.svg?v=6af83dfc15" width="100%" alt="On GitHub: 4,019 contributions since October 2023, 3,008 in the last 12 months, 48 repositories of my own, 6 of them public."></picture>
 
 <picture><source media="(max-width: 700px)" srcset="profile/calendar-mobile.svg?v=7e8c91ccd6"><img src="profile/calendar.svg?v=9cbb48cacd" width="100%" alt="3,008 contributions in the last 12 months"></picture>
 
